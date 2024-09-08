@@ -1,6 +1,4 @@
-# WP_Plugin_Base class
-
-## Setup method
+# Setup method
 
 ```php
 $plugin->setup( array(
