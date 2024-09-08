@@ -3,20 +3,15 @@ Extend the `WP_Plugin_Base` class from your main plugin class, override the `ini
 
 ```php
 namespace My_Plugin_Namespace;
-
 use WPFactory\WP_Dev_Utils\WP_Plugin_Base;
 
 if ( ! class_exists( 'My_Plugin_Namespace\Plugin' ) ) {
-
-	class Plugin extends WP_Plugin_Base {
-		
+	class Plugin extends WP_Plugin_Base {		
 		public function init() {
 			parent::init();
 			// Put your code here.
 		}
-
 	}
-
 }
 ```
 # Step 2
