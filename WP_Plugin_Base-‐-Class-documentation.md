@@ -2,8 +2,8 @@
 Setup the plugin from outside with the `setup()` method. Usage example:
 ```php
 $plugin->setup( array(
-	'file_path'         => __FILE__, // Plugin file path.
-	'hpos_compatibility' => 'ignore', // compatible | incompatible | ignore.
+	'file_path'          => __FILE__,
+	'hpos_compatibility' => 'compatible',
 	'versioning'        => array(
 		'version'      => '1.0.0',
 		'version_meta' => 'my_plugin_prefix_version',
