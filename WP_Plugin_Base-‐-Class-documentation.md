@@ -1,5 +1,5 @@
 # setup() method
-Setup the plugin from outside with the `setup()` method.
+Setup the plugin from outside with the `setup()` method. Usage example:
 ```php
 $plugin->setup( array(
 	'file_path'         => __FILE__, // Plugin file path.
@@ -24,7 +24,7 @@ $plugin->setup( array(
 ) );
 ```
 # add_action_links() method
-Conveniently add action links to the WordPress plugins page with the `add_action_links()` method.
+Conveniently add action links to the WordPress plugins page with the `add_action_links()` method. Usage example:
 ```php
 public function init() {
 	parent::init();
@@ -38,7 +38,7 @@ public function init() {
 }	
 ```
 # on_plugin_activation() method
-Run some code on plugin activation.
+Run some code on plugin activation. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
 	function on_plugin_activation( $args = null ) {
@@ -47,7 +47,7 @@ class Plugin extends WP_Plugin_Base {
 }
 ```
 # on_plugin_deactivation() method
-Run some code on plugin deactivation.
+Run some code on plugin deactivation. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
 	function on_plugin_deactivation( $args = null ) {
@@ -56,7 +56,7 @@ class Plugin extends WP_Plugin_Base {
 }
 ```
 # on_plugin_update() method
-Run some code on plugin update.
+Run some code on plugin update. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
 	function on_plugin_update( $args = null ) {
