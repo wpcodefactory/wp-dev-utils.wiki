@@ -1,5 +1,5 @@
 # setup() method
-Setup the plugin from outside with the `setup()` method. Usage example:
+Setup the plugin from outside the class with the `setup()` method. Usage example:
 ```php
 $plugin->setup( array(
 	'file_path'          => __FILE__,
