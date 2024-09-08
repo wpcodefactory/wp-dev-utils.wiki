@@ -50,7 +50,7 @@ class Plugin extends WP_Plugin_Base {
 Run some code on plugin deactivation.
 ```php
 class Plugin extends WP_Plugin_Base {
-	function on_plugin_activation( $args = null ) {
+	function on_plugin_deactivation( $args = null ) {
 		error_log( 'on_plugin_deactivation' );
 	}
 }
