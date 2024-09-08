@@ -1,5 +1,5 @@
 # setup() method
-
+Setup the plugin from outside with the `setup()` method.
 ```php
 $plugin->setup( array(
 	'file_path'         => __FILE__, // Plugin file path.
