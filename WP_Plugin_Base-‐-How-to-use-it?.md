@@ -69,7 +69,7 @@ register_deactivation_hook( __FILE__, __NAMESPACE__ . '\\initialize_plugin' );
 ```
 
 # Installation
-Set your composer.json like this:
+Set your `composer.json` like this:
 
 ```json
 {
