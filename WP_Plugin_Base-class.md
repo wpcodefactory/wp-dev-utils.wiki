@@ -18,7 +18,7 @@ $plugin->setup( array(
 			'plugin_name'   => 'WooCommerce',
 			'plugin_status' => 'disabled', // enabled | disabled.
 			'error_notice'  => '<strong>{dependent_plugin_name}</strong> depends on <strong>{required_plugin_name}</strong> plugin <strong>required_plugin_status}</strong>.',
-			'error_actions' => array( 'show_error_notice' ) // Possible values: show_error_notice, disable_dependent_plugin.
+			'error_actions' => array( 'show_error_notice' ), // Possible values: show_error_notice, disable_dependent_plugin.
 		),
 	)
 ) );
