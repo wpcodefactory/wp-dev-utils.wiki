@@ -1,4 +1,4 @@
-# Setup method
+# setup() method
 
 ```php
 $plugin->setup( array(
@@ -23,5 +23,31 @@ $plugin->setup( array(
 	)
 ) );
 ```
-# Action links
-test
+# add_action_links() method
+Conveniently add action links to the WordPress plugins page with the `add_action_links()` method.
+```php
+<?php
+namespace My_Plugin_Namespace;
+
+use WPFactory\WP_Dev_Utils\WP_Plugin_Base;
+
+if ( ! class_exists( 'My_Plugin_Namespace\Plugin' ) ) {
+
+	class Plugin extends WP_Plugin_Base {
+		
+		public function init() {
+			parent::init();
+
+			$this->add_action_links( array(
+				array(
+					'label'  => __( 'Cool test', 'guest-order-tracking-for-woocommerce' ),
+					'link'   => admin_url( 'admin.php?page=wc-settings&tab=alg_wc_guest_order_tracking' ),
+					'target' => '_self'
+				),
+			) );
+		}
+
+	}
+
+}
+```
