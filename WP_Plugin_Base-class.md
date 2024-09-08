@@ -37,3 +37,12 @@ public function init() {
 	) );
 }	
 ```
+# on_plugin_activation() method
+Run some code on plugin activation.
+```
+class Plugin extends WP_Plugin_Base {
+	function on_plugin_activation( $args = null ) {
+		error_log( 'on_plugin_activation' );
+	}
+}
+```
