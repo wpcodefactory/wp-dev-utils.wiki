@@ -31,6 +31,7 @@ function initialize_plugin(){
 	// Setups the plugin.
 	$plugin->setup( array(
 		'file_path'         => __FILE__, // Plugin file path.
+		'hpos_compatibility'=> 'ignore', // compatible | incompatible | ignore.
 		'versioning'        => array(
 			'version'      => '1.0.0',
 			'version_meta' => 'my_plugin_prefix_version',
