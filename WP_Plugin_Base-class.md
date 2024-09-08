@@ -22,3 +22,5 @@ $plugin->setup( array(
 		),
 	)
 ) );
+
+# Action links
