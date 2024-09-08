@@ -39,10 +39,29 @@ public function init() {
 ```
 # on_plugin_activation() method
 Run some code on plugin activation.
-```
+```php
 class Plugin extends WP_Plugin_Base {
 	function on_plugin_activation( $args = null ) {
 		error_log( 'on_plugin_activation' );
+	}
+}
+```
+# on_plugin_deactivation() method
+Run some code on plugin deactivation.
+```php
+class Plugin extends WP_Plugin_Base {
+	function on_plugin_activation( $args = null ) {
+		error_log( 'on_plugin_deactivation' );
+	}
+}
+```
+# on_plugin_update() method
+Run some code on plugin update.
+```php
+class Plugin extends WP_Plugin_Base {
+	function on_plugin_update( $args = null ) {
+		error_log( 'on_plugin_activation' );
+		error_log( print_r($args,true) );
 	}
 }
 ```
