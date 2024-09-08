@@ -28,7 +28,7 @@ Conveniently add action links to the WordPress plugins page with the `add_action
 ```php
 public function init() {
 	parent::init();
-		$this->add_action_links( array(
+	$this->add_action_links( array(
 		array(
 			'label'  => __( 'Cool test', 'guest-order-tracking-for-woocommerce' ),
 			'link'   => admin_url( 'admin.php?page=wc-settings&tab=alg_wc_guest_order_tracking' ),
