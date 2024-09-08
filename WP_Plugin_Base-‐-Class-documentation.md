@@ -3,6 +3,7 @@ Setup the plugin from outside with the `setup()` method. Usage example:
 ```php
 $plugin->setup( array(
 	'file_path'         => __FILE__, // Plugin file path.
+	'hpos_compatibility' => 'ignore', // compatible | incompatible | ignore.
 	'versioning'        => array(
 		'version'      => '2.1.7-dev',
 		'version_meta' => 'alg_wc_guest_order_tracking_version',
