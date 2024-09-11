@@ -26,7 +26,7 @@ my-plugin\src\pro\class-feature-a.php
 ```
 
 ## How to use it?
-It just need to be configured properly with the setup() method from the `WP_Plugin_Base` class. Example:
+It just need to be configured properly with the [setup()](https://github.com/wpcodefactory/wp-dev-utils/wiki/WP_Plugin_Base#setup) method from the `WP_Plugin_Base` class. Example:
 
 ```php
 'class_factory' => array(
