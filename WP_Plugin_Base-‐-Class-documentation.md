@@ -1,7 +1,7 @@
 # setup() method
 Setup the plugin with the `setup()` method. 
 
-**Parameters:**
+## Parameters: ##
 
 * **file_path** (string) - Plugin file path. Use `__FILE__` here.
 
@@ -16,8 +16,17 @@ Setup the plugin with the `setup()` method.
   * **domain** (string) - Domain used on the plugin localization.
   * **relative_path** (string) - Relative path used on the plugin localization.
 
+* **plugin_dependency** (array) - Setups plugin dependency.
+  * (array) 
+     * **plugin_path** (string) - Plugin path. Example: `woocommerce/woocommerce.php`.
+     * **plugin_name** (string) - Plugin name.
+     * **plugin_status** (string) - Plugin status. Default value: `enabled`. Possible values: `enabled`, `disabled`.
+     * **error_notice** (string) - Relative path used on the plugin localization. Default value: `'<strong>{dependent_plugin_name}</strong> depends on <strong>{required_plugin_name}</strong> plugin <strong>required_plugin_status}</strong>.'`.
+     * **error_actions** (array) - Actions that will run if the plugin requirement does not match. Possible values: `show_error_notice`, `disable_dependent_plugin`. Example: `array( 'show_error_notice' )`.
 
-Usage example:
+
+
+## Usage example ##
 
 ```php
 $plugin->setup( array(
