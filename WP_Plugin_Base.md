@@ -47,6 +47,10 @@ $plugin->setup( array(
 		'domain'        => 'my-plugin-domain',
 		'relative_path' => 'langs',
 	),
+	'class_factory' => array(
+		'base_namespace'      => __NAMESPACE__,
+		'priority_namespaces' => array( __NAMESPACE__ . '\\' . 'Pro' )
+	),
 	'plugin_dependency' => array(
 		array(
 			'plugin_path'   => 'woocommerce/woocommerce.php', // Path to the plugin file relative to the plugins directory. Ex:plugin-irectory/plugin-file.php.
