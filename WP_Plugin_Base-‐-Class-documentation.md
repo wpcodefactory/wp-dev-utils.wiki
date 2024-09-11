@@ -1,5 +1,24 @@
 # setup() method
-Setup the plugin from outside the class with the `setup()` method. Usage example:
+Setup the plugin with the `setup()` method. 
+
+**Parameters:**
+
+* **file_path** (string) - Plugin file path. Use `__FILE__` here.
+
+* **hpos_compatibility** (string) - Compatibility with HPOS. Accepted values: `compatible`, `incompatible`, `ignore`.
+
+* **versioning** (array)
+  * **version** (string) - Plugin version. Used to check the current plugin version and figure out when the plugin updates.      
+  * **version_meta** (string) - Meta used to save the plugin version.
+
+* **localization** (array)
+  * **action_hook** (string) - Hook used to initialize the plugin localization.      
+  * **domain** (string) - Domain used on the plugin localization.
+  * **relative_path** (string) - Relative path used on the plugin localization.
+
+
+Usage example:
+
 ```php
 $plugin->setup( array(
 	'file_path'          => __FILE__,
