@@ -25,8 +25,8 @@ class Feature_A extends My_Plugin\Feature_A {}
 my-plugin\src\pro\class-feature-a.php
 ```
 
+## How to use it?
 It just need to be configured properly with the setup() method from the `WP_Plugin_Base` class. Example:
-
 
 ```php
 'class_factory' => array(
@@ -34,3 +34,7 @@ It just need to be configured properly with the setup() method from the `WP_Plug
 	'priority_namespaces' => array( 'My_Plugin\\Pro' )
 ),
 ```
+
+And then, instead of instantiating a class like this:
+`new My_Plugin\Feature_A()`, you can call it like this: `class_factory->create( Feature_A::class )`. It's all optional, you decide when it makes sense to use it or not.
+
