@@ -10,7 +10,7 @@ For now, this is what it offers:
 * A Singleton class.
 
 # Methods
-Useful methods that you should know about. Some others you don't even need to be aware of.
+Useful methods that you should know about.
 
 ## setup()
 Setups the plugin. 
