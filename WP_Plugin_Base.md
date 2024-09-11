@@ -1,7 +1,7 @@
 # Methods
 
 ## setup()
-Setup the plugin with the `setup()` method. 
+Setups the plugin. 
 
 ### Parameters: ###
 
