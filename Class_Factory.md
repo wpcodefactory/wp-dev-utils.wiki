@@ -35,5 +35,5 @@ It just need to be configured properly with the [setup()](https://github.com/wpc
 ),
 ```
 
-And then, instead of instantiating a class like `new My_Plugin\Feature_A()`, you can call it like `class_factory->create( Feature_A::class )`. It's all optional, you decide when it makes sense to use it or not.
+And then, instead of instantiating a class like `new My_Plugin\Feature_A()`, you can call it like `$plugin->class_factory->create( Feature_A::class )`. It's all optional, you decide when it makes sense to use it or not.
 
