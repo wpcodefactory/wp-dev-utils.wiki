@@ -1,7 +1,9 @@
-# setup() method
+# Methods
+
+## setup() method
 Setup the plugin with the `setup()` method. 
 
-## Parameters: ##
+### Parameters: ###
 
 * **file_path** (string) - Plugin file path. Use `__FILE__` here.
 
@@ -30,7 +32,7 @@ Setup the plugin with the `setup()` method.
 
 
 
-## Usage example ##
+### Usage example ###
 
 ```php
 $plugin->setup( array(
@@ -56,7 +58,7 @@ $plugin->setup( array(
 	)
 ) );
 ```
-# add_action_links() method
+## add_action_links() method
 Conveniently add action links to the WordPress plugins page with the `add_action_links()` method. Usage example:
 ```php
 public function init() {
@@ -70,7 +72,7 @@ public function init() {
 	) );
 }	
 ```
-# on_plugin_activation() method
+## on_plugin_activation() method
 Run some code on plugin activation. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
@@ -79,7 +81,7 @@ class Plugin extends WP_Plugin_Base {
 	}
 }
 ```
-# on_plugin_deactivation() method
+## on_plugin_deactivation() method
 Run some code on plugin deactivation. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
@@ -88,7 +90,7 @@ class Plugin extends WP_Plugin_Base {
 	}
 }
 ```
-# on_plugin_update() method
+## on_plugin_update() method
 Run some code on plugin update. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
