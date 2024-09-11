@@ -35,6 +35,5 @@ It just need to be configured properly with the setup() method from the `WP_Plug
 ),
 ```
 
-And then, instead of instantiating a class like this:
-`new My_Plugin\Feature_A()`, you can call it like this: `class_factory->create( Feature_A::class )`. It's all optional, you decide when it makes sense to use it or not.
+And then, instead of instantiating a class like `new My_Plugin\Feature_A()`, you can call it like `class_factory->create( Feature_A::class )`. It's all optional, you decide when it makes sense to use it or not.
 
