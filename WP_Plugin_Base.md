@@ -1,4 +1,4 @@
-WP_Plugin_Base is a class designed to be extended by the main plugin class. It provides useful and convenient features for your plugin, so you no longer have to create them from scratch with every new project.
+`WP_Plugin_Base` is a class designed to be extended by the main plugin class. It provides useful and convenient features for your plugin, so you no longer have to create them from scratch with every new project.
 
 For now, this is what it offers:
 
