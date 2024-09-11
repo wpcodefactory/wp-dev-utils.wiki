@@ -31,7 +31,7 @@ Setups the plugin.
   * **domain** (string) - Domain used on the plugin localization.
   * **relative_path** (string) - Relative path used on the plugin localization. Default value: `langs`.
 
-* **class_factory** (array) - Setups [dynamic class loading](https://github.com/wpcodefactory/wp-dev-utils/wiki/Class_Factory-documentation).
+* **class_factory** (array) - Setups [dynamic class loading](https://github.com/wpcodefactory/wp-dev-utils/wiki/Class_Factory).
   * **base_namespace** (string) - Expected value: `__NAMESPACE__`.   
   * **priority_namespaces** (string) - Expected value: `array( __NAMESPACE__ . '\\' . 'Pro' )`.   
 
