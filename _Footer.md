@@ -6,4 +6,4 @@
 * [How to use it?](https://github.com/wpcodefactory/wp-dev-utils/wiki/WP_Plugin_Base-%E2%80%90-How-to-use-it)
 
 # Class_Factory
-[Documentation](https://github.com/wpcodefactory/wp-dev-utils/wiki/Class_Factory-documentation)
+* [Documentation](https://github.com/wpcodefactory/wp-dev-utils/wiki/Class_Factory-documentation)
