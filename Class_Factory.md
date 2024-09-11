@@ -18,7 +18,7 @@ my-plugin\src\pro\class-feature-a.php
 
 Sometimes, on Pro version, both classes end up being loaded. That is not wrong, but we are losing some opportunities here. First, it's boring to manually load the `My_Plugin\Pro\Feature_A` class given we already have its free version loaded. On top of that, we're not using some cool inheritance stuff here. If there is some method from `My_Plugin\Feature_A`, it would be very interesting to use and customize it on `My_Plugin\Pro\Feature_A` by simply overriding it. 
 
-That what `Class_Factory` is capable of doing. On the Pro version of the plugin, instead of loading `My_Plugin\Feature_A`, it will automatically load `My_Plugin\Pro\Feature_A`, due to the `Pro` namespace and to the matching class name. If we simply extend the free version on the Pro class, the magic will happen. Example: 
+That what `Class_Factory` is capable of doing. On the Pro version of the plugin, instead of loading `My_Plugin\Feature_A`, it will automatically load `My_Plugin\Pro\Feature_A`, due to the `Pro` namespace and to the matching class name. Now, if we simply extend the free version on the Pro class, the magic will happen. Example: 
 ```php
 namespace My_Plugin\Pro;
 class Feature_A extends My_Plugin\Feature_A {}
