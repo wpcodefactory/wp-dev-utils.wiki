@@ -1,18 +1,36 @@
-Load classes dynamically with the `Class_Factory` class.
+Besides instantiating classes dynamically, this class allows loading classes based on priority.
 
-The most interesting feature of this class is to load the class you need in the most convenient way possible. All in all, it will check if there is a priority class to be loaded based on the namespace, so instead of loading class A, it will load class B.
+Let's suppose a very common scenario of having a free version and a pro version of a plugin. In that case, we could have a structure like this:
 
-Let's suppose a very common scenario of having a free version and a pro version of a plugin. Sometimes it's usual to have a class on Pro version that is almost exactly the same as the free version but with more code or features, and even so, both of them are loaded.  
-
-If `Class_Factory` was properly set in the setup method with:
+**Free version:** Feature A in a basic form.
 ```php
-'class_factory' => array(
-	'base_namespace'      => __NAMESPACE__,
-	'priority_namespaces' => array( __NAMESPACE__ . '\\' . 'Pro' )
-),
+namespace My_Plugin;
+class Feature_A{}
+my-plugin\src\class-feature-a.php
 ```
 
-Let's suppose you want to use the class `Custom_Namespace\My_Class` on the free version of your plugin, and on the Pro version you would like to use the class `Custom_Namespace\Pro\My_Class`.
+**Pro version:** Feature A with more resources.
+```php
+namespace My_Plugin\Pro;
+class Feature_A{}
+my-plugin\src\pro\class-feature-a.php
+```
 
-The 
+Sometimes, on Pro version, both classes end up being loaded. That is not wrong, but we are losing some opportunities here. First, it's boring to manually load the `My_Plugin\Pro\Feature_A` class given we already have its free version loaded. On top of that, we're not using some cool inheritance stuff here. If there is some method from `My_Plugin\Feature_A`, it would be very interesting to use and customize it on `My_Plugin\Pro\Feature_A` by simply overriding it. 
 
+That what `Class_Factory` is capable of doing. On the Pro version of the plugin, instead of loading `My_Plugin\Feature_A`, it will automatically load `My_Plugin\Pro\Feature_A`, due to the `Pro` namespace and to the matching class name. If we simply extend the free version on the Pro class, the magic will happen. Example: 
+```php
+namespace My_Plugin\Pro;
+class Feature_A extends My_Plugin\Feature_A {}
+my-plugin\src\pro\class-feature-a.php
+```
+
+It just need to be configured properly with the setup() method from the `WP_Plugin_Base` class. Example:
+
+
+```php
+'class_factory' => array(
+	'base_namespace'      => 'My_Plugin',
+	'priority_namespaces' => array( 'My_Plugin\\Pro' )
+),
+```
