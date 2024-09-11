@@ -12,9 +12,13 @@ Setup the plugin with the `setup()` method.
   * **version_meta** (string) - Meta used to save the plugin version.
 
 * **localization** (array)
-  * **action_hook** (string) - Hook used to initialize the plugin localization.      
+  * **action_hook** (string) - Hook used to initialize the plugin localization. Most probably, you should use `plugins_loaded` here. Default value: `init`.      
   * **domain** (string) - Domain used on the plugin localization.
-  * **relative_path** (string) - Relative path used on the plugin localization.
+  * **relative_path** (string) - Relative path used on the plugin localization. Default value: `langs`.
+
+* **class_factory** (array) - Setups dynamic class loading.
+  * **base_namespace** (string) - Expected value: `__NAMESPACE__`.   
+  * **priority_namespaces** (string) - Expected value: `array( __NAMESPACE__ . '\\' . 'Pro' )`.   
 
 * **plugin_dependency** (array) - Setups plugin dependency.
   * (array) 
