@@ -13,7 +13,7 @@ For now, this is what it offers:
 # Methods
 Useful methods that you should know about.
 
-<h1>**`setup( array $args = null )`**</h1>
+## `setup( array $args = null )`
 
 Setups the plugin. 
 
