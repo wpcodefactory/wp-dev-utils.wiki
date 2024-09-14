@@ -1,4 +1,8 @@
-Besides instantiating classes dynamically, this class allows loading classes based on priority.
+## Brief description
+Load classes dynamically, and smartly. Example. If class `My_Plugin\Pro\Class_A` exists, load it instead of `My_Plugin\Class_A`.
+
+## Full description
+Besides instantiating classes dynamically, this class allows loading classes based on priority. 
 
 Let's suppose a very common scenario of having a free version and a pro version of a plugin. In that case, we could have a structure like this:
 
