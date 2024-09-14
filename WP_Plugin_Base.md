@@ -13,7 +13,9 @@ For now, this is what it offers:
 # Methods
 Useful methods that you should know about.
 
-## `setup( array $args = null )`
+```php
+setup( array $args = null )
+```
 Setups the plugin. 
 
 ### Parameters: ###
