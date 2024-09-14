@@ -13,8 +13,10 @@ For now, this is what it offers:
 # Methods
 Useful methods that you should know about.
 
+##### setup
+
 ```php
-setup( array $args = null )
+ setup( array $args = null )
 ```
 Setups the plugin. 
 
