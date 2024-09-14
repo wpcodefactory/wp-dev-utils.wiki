@@ -13,37 +13,35 @@ For now, this is what it offers:
 # Methods
 Useful methods that you should know about.
 
-## setup()
+## `setup( array $args = null )`
 Setups the plugin. 
 
 ### Parameters: ###
 
-* **file_path** (string) - Plugin file path. Use `__FILE__` here.
+* **`file_path`** (string) - Plugin file path. Use `__FILE__` here.
 
-* **hpos_compatibility** (string) - Compatibility with HPOS. Accepted values: `compatible`, `incompatible`, `ignore`.
+* **`hpos_compatibility`** (string) - Compatibility with HPOS. Accepted values: `compatible`, `incompatible`, `ignore`.
 
-* **versioning** (array)
-  * **version** (string) - Plugin version. Used to check the current plugin version and figure out when the plugin updates.      
-  * **version_meta** (string) - Meta used to save the plugin version.
+* **`versioning`** (array)
+  * **`version`** (string) - Plugin version. Used to check the current plugin version and figure out when the plugin updates.      
+  * **`version_meta`** (string) - Meta used to save the plugin version.
 
-* **localization** (array)
-  * **action_hook** (string) - Hook used to initialize the plugin localization. Most probably, you should use `plugins_loaded` here. Default value: `init`.      
-  * **domain** (string) - Domain used on the plugin localization.
-  * **relative_path** (string) - Relative path used on the plugin localization. Default value: `langs`.
+* **`localization`** (array)
+  * **`action_hook`** (string) - Hook used to initialize the plugin localization. Most probably, you should use `plugins_loaded` here. Default value: `init`.      
+  * **`domain`** (string) - Domain used on the plugin localization.
+  * **`relative_path`** (string) - Relative path used on the plugin localization. Default value: `langs`.
 
-* **class_factory** (array) - Setups [dynamic class loading](https://github.com/wpcodefactory/wp-dev-utils/wiki/Class_Factory).
-  * **base_namespace** (string) - Expected value: `__NAMESPACE__`.   
-  * **priority_namespaces** (string) - Expected value: `array( __NAMESPACE__ . '\\' . 'Pro' )`.   
+* **`class_factory`** (array) - Setups [dynamic class loading](https://github.com/wpcodefactory/wp-dev-utils/wiki/Class_Factory).
+  * **`base_namespace`** (string) - Expected value: `__NAMESPACE__`.   
+  * **`priority_namespaces`** (string) - Expected value: `array( __NAMESPACE__ . '\\' . 'Pro' )`.   
 
-* **plugin_dependency** (array) - Setups plugin dependency.
+* **`plugin_dependency`** (array) - Setups plugin dependency.
   * (array) 
-     * **plugin_path** (string) - Plugin path. Example: `woocommerce/woocommerce.php`.
-     * **plugin_name** (string) - Plugin name.
-     * **plugin_status** (string) - Plugin status. Default value: `enabled`. Possible values: `enabled`, `disabled`.
-     * **error_notice** (string) - Relative path used on the plugin localization. Default value: `'<strong>{dependent_plugin_name}</strong> depends on <strong>{required_plugin_name}</strong> plugin <strong>required_plugin_status}</strong>.'`.
-     * **error_actions** (array) - Actions that will run if the plugin requirement does not match. Possible values: `show_error_notice`, `disable_dependent_plugin`. Example: `array( 'show_error_notice' )`.
-
-
+     * **`plugin_path`** (string) - Plugin path. Example: `woocommerce/woocommerce.php`.
+     * **`plugin_name`** (string) - Plugin name.
+     * **`plugin_status`** (string) - Plugin status. Default value: `enabled`. Possible values: `enabled`, `disabled`.
+     * **`error_notice`** (string) - Relative path used on the plugin localization. Default value: `'<strong>{dependent_plugin_name}</strong> depends on <strong>{required_plugin_name}</strong> plugin <strong>required_plugin_status}</strong>.'`.
+     * **`error_actions`** (array) - Actions that will run if the plugin requirement does not match. Possible values: `show_error_notice`, `disable_dependent_plugin`. Example: `array( 'show_error_notice' )`.
 
 ### Usage example ###
 
