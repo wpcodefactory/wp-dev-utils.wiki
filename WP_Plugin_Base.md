@@ -73,7 +73,7 @@ $plugin->setup( array(
 	)
 ) );
 ```
-## `add_action_links()`
+## `add_action_links( array $args = null )`
 Conveniently add action links to the WordPress plugins page with the `add_action_links()` method. Usage example:
 ```php
 public function init() {
@@ -87,7 +87,7 @@ public function init() {
 	) );
 }	
 ```
-## `on_plugin_activation()`
+## `on_plugin_activation( array $args = null )`
 Run some code on plugin activation. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
@@ -96,7 +96,7 @@ class Plugin extends WP_Plugin_Base {
 	}
 }
 ```
-## `on_plugin_deactivation()`
+## `on_plugin_deactivation( array $args = null )`
 Run some code on plugin deactivation. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
@@ -105,7 +105,7 @@ class Plugin extends WP_Plugin_Base {
 	}
 }
 ```
-## `on_plugin_update()`
+## `on_plugin_update( array $args = null )`
 Run some code on plugin update. Usage example:
 ```php
 class Plugin extends WP_Plugin_Base {
