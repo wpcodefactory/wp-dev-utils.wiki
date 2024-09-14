@@ -13,14 +13,11 @@ For now, this is what it offers:
 # Methods
 Useful methods that you should know about.
 
-##### setup
+<h1>**`setup( array $args = null )`**</h1>
 
-```php
- setup( array $args = null )
-```
 Setups the plugin. 
 
-### Parameters: ###
+**Parameters:**
 
 * **`file_path`** (string) - Plugin file path. Use `__FILE__` here.
 
